@@ -1,1 +1,5 @@
+HEAD
 // Versión estable del Grupo G2
+
+Console.WriteLine("Versión de desarrollo G12");
+G2_Desarrollo
